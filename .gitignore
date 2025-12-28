@@ -1,0 +1,3 @@
+/.venv
+/big_voting_threshold.ipynb
+models/*.pkl
