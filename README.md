@@ -12,7 +12,7 @@ Predict whether a bank customer will churn (close their account) based on demogr
 
 | Model | CV F1 Score | Kaggle Score | Description |
 |-------|-------------|--------------|-------------|
-| **VotingClassifier (XGB + LGBM + Stacking)** | **0.6655** | **0.66231** | Best performing ensemble |
+| **VotingClassifier (XGB + LGBM + Stacking) in big_voting.ipynb** | **0.6655** | **0.66231** | Best performing ensemble |
 
 ### Winning Configuration
 ```python
@@ -47,13 +47,6 @@ Bank-Churn-Challenge/
 │   ├── big_stacking.ipynb      # Large stacking experiment
 │   ├── big_voting_threshold.ipynb  # Threshold optimization
 │   └── optimization.ipynb      # Feature engineering + optimization
-│
-├── models/              # Saved trained models (.pkl)
-│   ├── best_big_voting.pkl     # 🏆 Best model (but too heavy to push it on Github)
-│   ├── best_big_voting_random.pkl
-│   ├── best_boosting.pkl
-│   ├── best_stacking.pkl
-│   └── ...
 │
 ├── submissions/         # Kaggle submission files
 │   ├── submission_big_voting.csv
